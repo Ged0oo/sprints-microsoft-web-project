@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Products - FreshBite</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2><i class="fas fa-utensils"></i> FreshBite</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link active">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Products Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Discover our wide selection of fresh food and premium beverages</p>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Food Products -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-pizza-slice product-icon"></i>
+                    </div>
+                    <h3>Artisan Pizza</h3>
+                    <p class="product-description">Hand-tossed dough with fresh mozzarella and organic tomatoes</p>
+                    <p class="price">$24.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-hamburger product-icon"></i>
+                    </div>
+                    <h3>Gourmet Burger</h3>
+                    <p class="product-description">Grass-fed beef with artisan bun and fresh vegetables</p>
+                    <p class="price">$18.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-fish product-icon"></i>
+                    </div>
+                    <h3>Fresh Salmon</h3>
+                    <p class="product-description">Wild-caught Atlantic salmon, perfectly seasoned</p>
+                    <p class="price">$28.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-bread-slice product-icon"></i>
+                    </div>
+                    <h3>Artisan Bread</h3>
+                    <p class="product-description">Freshly baked sourdough with organic flour</p>
+                    <p class="price">$8.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-cheese product-icon"></i>
+                    </div>
+                    <h3>Premium Cheese</h3>
+                    <p class="product-description">Aged cheddar from local dairy farms</p>
+                    <p class="price">$15.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-apple-alt product-icon"></i>
+                    </div>
+                    <h3>Organic Fruits</h3>
+                    <p class="product-description">Fresh seasonal fruits from organic farms</p>
+                    <p class="price">$12.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <!-- Beverage Products -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-coffee product-icon"></i>
+                    </div>
+                    <h3>Premium Coffee</h3>
+                    <p class="product-description">Single-origin arabica beans, expertly roasted</p>
+                    <p class="price">$12.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-wine-bottle product-icon"></i>
+                    </div>
+                    <h3>Organic Wine</h3>
+                    <p class="product-description">Handcrafted red wine from organic vineyards</p>
+                    <p class="price">$34.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-glass-whiskey product-icon"></i>
+                    </div>
+                    <h3>Craft Beer</h3>
+                    <p class="product-description">Locally brewed IPA with citrus notes</p>
+                    <p class="price">$6.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-tint product-icon"></i>
+                    </div>
+                    <h3>Spring Water</h3>
+                    <p class="product-description">Pure mountain spring water in glass bottles</p>
+                    <p class="price">$4.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-blender product-icon"></i>
+                    </div>
+                    <h3>Fresh Smoothie</h3>
+                    <p class="product-description">Tropical fruit blend with yogurt and honey</p>
+                    <p class="price">$9.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-leaf product-icon"></i>
+                    </div>
+                    <h3>Herbal Tea</h3>
+                    <p class="product-description">Organic chamomile and lavender blend</p>
+                    <p class="price">$7.99</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-utensils"></i> FreshBite</h3>
+                    <p>Your trusted partner for fresh, organic, and delicious food & beverages.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fresh Street, Food City, FC 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@freshbite.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FreshBite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
